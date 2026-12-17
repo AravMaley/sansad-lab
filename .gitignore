@@ -7,3 +7,5 @@ Thumbs.db
 *.log
 .vscode/
 __pycache__/
+
+graphify-out/
